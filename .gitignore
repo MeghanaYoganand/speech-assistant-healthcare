@@ -18,3 +18,5 @@ __pycache__/
 # IDE/editor settings
 .vscode/
 .idea/
+
+.DS_Store
