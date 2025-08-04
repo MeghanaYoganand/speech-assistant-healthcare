@@ -1,0 +1,18 @@
+# Python + FastAPI
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+venv/
+*.sqlite3
+.idea/
+*.db
+
+# Audio/recordings
+*.wav
+*.mp3
+
+# VSCode or editor configs
+.vscode/
