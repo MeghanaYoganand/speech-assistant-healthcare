@@ -1,18 +1,20 @@
-# Python + FastAPI
+# Ignore Python environment
+venv/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.env
-.env.*
-venv/
-*.sqlite3
-.idea/
-*.db
 
-# Audio/recordings
+# Ignore audio + temp files
 *.wav
 *.mp3
+*.db
+*.sqlite3
 
-# VSCode or editor configs
+# Ignore environment config
+.env
+.env.*
+
+# IDE/editor settings
 .vscode/
+.idea/
