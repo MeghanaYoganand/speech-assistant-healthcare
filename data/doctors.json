@@ -1,0 +1,20 @@
+{
+  "doctors": [
+    {
+      "name": "Dr.Nagesh",
+      "available_days": ["Monday", "Wednesday"]
+    },
+    {
+      "name": "Dr. Madhav",
+      "available_days": ["Tuesday", "Thursday"]
+    },
+    {
+      "name": "Dr. Vinoth",
+      "available_days": ["Wednesday", "Friday"]
+    },
+    {
+      "name": "Dr. Patel",
+      "available_days": ["Monday", "Friday"]
+    }
+  ]
+}
